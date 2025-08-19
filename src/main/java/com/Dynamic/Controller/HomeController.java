@@ -12,6 +12,7 @@ import com.Dynamic.Entity.UserRegistration;
 import com.Dynamic.service.JoinUsService;
 import com.Dynamic.service.UserRegistrationServise;
 import com.Dynamic.service.UserService;
+
 import jakarta.servlet.http.HttpSession;
 
 @Controller
@@ -33,7 +34,7 @@ public class HomeController {
 	
 	@RequestMapping(value = {"","/","home"})
 	public String displayHome(Model model) {
-		model.addAttribute("UserName"," Harendra Ranjan");
+		model.addAttribute("UserName"," Sumit Sharma ");
 		return "index";
 	}
 	
